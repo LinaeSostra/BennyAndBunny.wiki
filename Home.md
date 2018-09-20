@@ -4,4 +4,4 @@ This project was part of my final 4th year elective in the SFU Mechatronics Prog
 
 Due to Reinforcement Learning being a lot of trial and error, I thought running reinforcement learning algorithms on some cute, vacuum-like robots would be perfect since people are already accustomed to vacuum robots bumping all over a house.
 
-![](https://photos.app.goo.gl/9nXsMdZMnZ3s1WEZA)
+![This is Benny on the far left and Bunny on the far right.](https://imgur.com/a/ElqCD57)
